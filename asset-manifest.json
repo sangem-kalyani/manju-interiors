@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/manju-interiors/static/css/main.d29f6d95.css",
+    "main.js": "/manju-interiors/static/js/main.fd867aa5.js",
+    "static/js/453.b54b8872.chunk.js": "/manju-interiors/static/js/453.b54b8872.chunk.js",
+    "static/media/kitchen1.jpg": "/manju-interiors/static/media/kitchen1.6415d42ced9f73f524cb.jpg",
+    "static/media/pooja2.jpg": "/manju-interiors/static/media/pooja2.1aca6b1c0fa9f50db860.jpg",
+    "static/media/tv1.jpg": "/manju-interiors/static/media/tv1.d76db2a70585fccc2d49.jpg",
+    "static/media/pooja1.jpg": "/manju-interiors/static/media/pooja1.8afc71633a9f017f866e.jpg",
+    "static/media/ceiling1.jpg": "/manju-interiors/static/media/ceiling1.22f55c3b67cd76d18faf.jpg",
+    "index.html": "/manju-interiors/index.html",
+    "main.d29f6d95.css.map": "/manju-interiors/static/css/main.d29f6d95.css.map",
+    "main.fd867aa5.js.map": "/manju-interiors/static/js/main.fd867aa5.js.map",
+    "453.b54b8872.chunk.js.map": "/manju-interiors/static/js/453.b54b8872.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d29f6d95.css",
+    "static/js/main.fd867aa5.js"
+  ]
+}
