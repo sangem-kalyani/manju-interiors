@@ -1,38 +1,49 @@
-.App {
-  text-align: center;
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+html,body{width:100%;overflow-x:hidden}
+.app{min-height:100vh;display:flex;flex-direction:column;background:#f8f9fa}
+.main{flex:1;width:100%}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+/* Navbar */
+.navbar{background:#0d1b2a;color:white;display:flex;justify-content:space-between;align-items:center;padding:16px 25px;position:sticky;top:0;z-index:100}
+.navbar h2{cursor:pointer;font-size:20px}
+.nav-links button{background:none;border:none;color:white;margin-left:18px;font-size:15px;cursor:pointer}
+.nav-links button:hover{color:#e67e22}
+.hamburger{display:none;font-size:26px;cursor:pointer}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+/* Hero */
+.hero{position:relative;height:68vh;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero-text{position:absolute;bottom:0;width:100%;background:linear-gradient(transparent,rgba(0,0,0,0.85));color:white;padding:30px}
+
+/* Sections */
+.section{padding:60px 20px;max-width:1100px;margin:auto;text-align:center}
+.about-page{display:flex;flex-wrap:wrap;gap:30px;padding:50px 20px;max-width:1100px;margin:auto;background:white}
+.about-left{flex:1;min-width:280px}
+.about-left img{width:100%;height:400px;object-fit:cover;border-radius:18px}
+.about-right{flex:1;min-width:280px}
+.about-stats{display:flex;gap:25px;margin-top:20px}
+.cards{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:30px}
+.card{background:white;padding:22px;border-radius:14px;box-shadow:0 5px 15px rgba(0,0,0,0.08);width:280px;text-align:left}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:25px}
+.p-item{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+.p-item img{width:100%;height:200px;object-fit:cover}
+.p-item span{display:block;padding:10px;font-weight:600}
+.contact-page{background:#0d1b2a;color:white;padding:70px 20px;text-align:center;min-height:70vh}
+.contact-box{display:flex;flex-wrap:wrap;justify-content:center;gap:50px;margin-top:35px}
+.wa-btn{background:#25D366;color:white;padding:8px 18px;border-radius:20px;text-decoration:none;display:inline-block;margin-top:8px}
+footer{background:#08111c;color:#aaa;padding:15px;text-align:center;margin-top:auto}
+
+/* MOBILE - HAMBURGER */
+@media(max-width:768px){
+ .hamburger{display:block}
+ .nav-links{
+    position:absolute;top:60px;right:0;
+    background:#0d1b2a;width:200px;
+    flex-direction:column;padding:20px;
+    display:none;box-shadow:-5px 5px 15px rgba(0,0,0,0.3)
   }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+ .nav-links.open{display:flex}
+ .nav-links button{margin:12px 0;text-align:left;font-size:16px}
+ .hero{height:50vh}
+ .hero-text h1{font-size:22px}
 }
